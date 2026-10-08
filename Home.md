@@ -5,10 +5,7 @@
 <p><strong>Introdução aos Sistemas de Informação</strong> · LEIC 2026-27 · ISEL
 <strong>Parte 1</strong> · Publicação: 28/09/2026 · <strong>Entrega: 19/10/2026</strong></p>
 </blockquote>
-<h2>Índice</h2>
-<ol>
 
-</ol>
 <hr>
 <h2>Sobre o projeto</h2>
 <p>Base de dados de suporte a uma plataforma de <strong>exames nacionais de acesso ao ensino superior</strong>. O objetivo é garantir <strong>integridade</strong>, <strong>rastreabilidade</strong> e <strong>transparência</strong> de todo o processo: desde a inscrição do aluno numa prova até à classificação final.</p>
