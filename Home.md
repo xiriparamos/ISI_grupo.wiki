@@ -7,16 +7,7 @@
 </blockquote>
 <h2>Índice</h2>
 <ol>
-<li><a href="https://claude.ai/chat/c23ee05f-064c-43a5-94d3-968bde373900#sobre-o-projeto">Sobre o projeto</a></li>
-<li><a href="https://claude.ai/chat/c23ee05f-064c-43a5-94d3-968bde373900#equipa">Equipa</a></li>
-<li><a href="https://claude.ai/chat/c23ee05f-064c-43a5-94d3-968bde373900#entreg%C3%A1veis-da-parte-1">Entregáveis da Parte 1</a></li>
-<li><a href="https://claude.ai/chat/c23ee05f-064c-43a5-94d3-968bde373900#estado-atual">Estado atual</a></li>
-<li><a href="https://claude.ai/chat/c23ee05f-064c-43a5-94d3-968bde373900#modelo-conceptual-eae">Modelo conceptual (EAE)</a></li>
-<li><a href="https://claude.ai/chat/c23ee05f-064c-43a5-94d3-968bde373900#dicion%C3%A1rio-de-dados">Dicionário de dados</a></li>
-<li><a href="https://claude.ai/chat/c23ee05f-064c-43a5-94d3-968bde373900#restri%C3%A7%C3%B5es-de-integridade">Restrições de integridade</a></li>
-<li><a href="https://claude.ai/chat/c23ee05f-064c-43a5-94d3-968bde373900#decis%C3%B5es-e-pressupostos">Decisões e pressupostos</a></li>
-<li><a href="https://claude.ai/chat/c23ee05f-064c-43a5-94d3-968bde373900#estrutura-do-reposit%C3%B3rio">Estrutura do repositório</a></li>
-<li><a href="https://claude.ai/chat/c23ee05f-064c-43a5-94d3-968bde373900#como-contribuir">Como contribuir</a></li>
+
 </ol>
 <hr>
 <h2>Sobre o projeto</h2>
